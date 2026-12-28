@@ -15,7 +15,7 @@ japonesa (Rev 1) para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.0](../../releases/tag/v1.0)**.
+Última versión: **[v1.1](../../releases/tag/v1.1)**.
 
 | Parte | Estado |
 |---|---|
@@ -38,13 +38,7 @@ Detalles técnicos:
   fuente del juego.
 - Bancos de diálogo ampliados hasta el máximo que admite el juego para que quepa el castellano.
 
-Se quedan como en el original:
-
-- El logotipo y los rótulos gráficos en inglés que forman parte de la imagen del juego
-  («PRESS ANY BUTTON», «NEW GAME», «COMP», «STATUS», «FULL MOON», «YES/NO»…).
-- Los menús y rótulos que el original ya escribe en inglés (HP, MP, EXP, LEVEL…) y los estados
-  alterados (POISON, PALYZE, STONE…).
-- La mecánica del juego: no se añade ninguna mejora respecto al original.
+Se conservan el logotipo, las opciones de la pantalla de título en inglés, las siglas COMP y AUTO, algunos rótulos de configuración y los estados alterados como POISON o STONE. Se mantiene la mecánica del juego.
 
 ### Comprobaciones y trabajo pendiente
 
@@ -69,6 +63,13 @@ datos del disco, incluidas las combinaciones de fragmentos de la negociación). 
 revisión se han hecho con asistencia de IA, sin revisores humanos independientes. Si encuentras un
 error, abre una incidencia con una captura.
 
+## Cambios de la versión 1.1
+
+- El menú de campo y las órdenes del combate se muestran en castellano. El submenú de objetos ofrece «Usar», «Ordenar», «Mover» y «Tirar».
+- Se han traducido las confirmaciones, los títulos de guardado y carga, las ranuras, los rótulos del mapa y varios indicadores de estado. Se usan PV y PM, «Libre» y fases como «Luna llena».
+
+En Beetle PSX se han comprobado el gimnasio de Okamoto, la escritura en la tarjeta, la carga después de reiniciar y un combate del espacio virtual. Quedan rótulos en inglés en el título, algunos ajustes y estados alterados. Faltan una partida completa y la prueba en consola.
+
 ## Cómo aplicar el parche
 
 1. Descarga el parche `.xdelta` de la sección **[Releases](../../releases)**.
@@ -92,9 +93,9 @@ error, abre una incidencia con una captura.
    no sirve.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "Shin Megami Tensei II (Japan) (Rev 1).bin" parche.xdelta "Shin Megami Tensei II (ES).bin"`
+   - **Linux / macOS**: `xdelta3 -d -s "Shin Megami Tensei II (Japan) (Rev 1).bin" Shin.Megami.Tensei.II.ES.v1.1.xdelta "Shin Megami Tensei II (ES).bin"`
 5. Comprueba que el BIN resultante mide 222.694.416 bytes y tiene el MD5
-   **`57dfdc4aafe32252d3ced554d8d92be2`** (v1.0).
+   **`1c460fc284af9678872583cbec690d0e`** (v1.1).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Shin Megami Tensei II (ES).cue`:
 
    ```
@@ -106,6 +107,8 @@ error, abre una incidencia con una captura.
 7. Carga el CUE en tu emulador y empieza una partida nueva.
 
 Aplica cada versión sobre el **BIN japonés original**, no sobre una copia ya traducida.
+
+SHA-256 del parche 1.1 — `9bd570d7bcaa14b59e9fdace91634b1078327c167a3748fa6dcaffb5388c7581`
 
 ## Créditos
 
